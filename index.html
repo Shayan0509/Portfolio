@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shayan — Software Engineering Student &amp; Aspiring Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Shayan, a Software Engineering student from Pakistan studying at Aptech &amp; Aligarh Institute, building projects with HTML, CSS, JavaScript, PHP and MySQL while learning the MERN stack." />
+  <meta name="keywords" content="Shayan, Software Engineering Student, Full Stack Developer, Web Developer Pakistan, MERN Stack, PHP Developer, Aptech, Aligarh Institute" />
+  <meta name="author" content="Shayan" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Shayan — Software Engineering Student &amp; Aspiring Full Stack Developer" />
+  <meta property="og:description" content="Portfolio showcasing projects, skills and the learning journey of Shayan, a Software Engineering student from Pakistan." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Shayan<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#learning" class="nav-link">Learning</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">Hi, my name is</p>
+        <h1 class="hero-name">Shayan</h1>
+        <h2 class="hero-role">
+          Software Engineering Student <span class="dot-sep">|</span> Aspiring Full Stack Developer
+        </h2>
+        <p class="hero-text">
+          I am a Software Engineering student passionate about web development and software
+          engineering. I enjoy building websites, learning new technologies, and continuously
+          improving my development skills.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+          <!-- <a href="assets/Shayan-CV.pdf" class="btn btn-ghost" download>
+            Download CV <i class="fa-solid fa-download"></i>
+          </a> -->
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/Shayan0509" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/muhammad-shayan-nabi-475896352/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <!-- <a href="mailto:shayannabi09@gmail.com" target="_blank"  aria-label="Email" class="social-icon">
+            <i class="fa-solid fa-envelope"></i>
+          </a> -->
+          <a href="https://wa.me/923291168794" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-icon">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="code-window">
+          <div class="code-window-bar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="code-window-title">profile.js</span>
+          </div>
+          <pre class="code-window-body"><code id="typedCode"></code><span class="cursor">&#8203;</span></pre>
+        </div>
+        <div class="glow glow-blue"></div>
+        <div class="glow glow-purple"></div>
+      </div>
+
+    </div>
+
+    <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="section" id="about">
+    <div class="container">
+      <p class="section-eyebrow">About</p>
+      <h2 class="section-title">Get to know me</h2>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a Software Engineering student currently pursuing diploma programs at
+            <strong>Aptech Pakistan</strong> and <strong>Aligarh Institute</strong>. My journey
+            into development started with curiosity about how websites work, and it has grown
+            into a genuine passion for building things that are useful and well designed.
+          </p>
+          <p>
+            Over time I've worked with <strong>HTML, CSS, JavaScript, PHP, MySQL and Firebase</strong>,
+            building small projects that helped me understand how the pieces of a web
+            application fit together. I'm a continuous learner who believes in figuring things
+            out by building &mdash; reading documentation, breaking things, and fixing them again.
+          </p>
+          <p>
+            Right now I'm focused on becoming a <strong>Full Stack Developer</strong> by learning
+            the <strong>MERN Stack</strong> (MongoDB, Express.js, React.js and Node.js). I'm not
+            claiming to be an expert &mdash; I'm a student who is consistently practicing,
+            building real projects, and aiming to be ready for an internship or junior developer
+            role where I can keep growing.
+          </p>
+        </div>
+
+        <div class="about-highlights">
+          <div class="highlight-card glass">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h3>Currently Studying</h3>
+            <p>Diploma in Software Engineering at Aptech Pakistan &amp; Aligarh Institute (2024&ndash;2027)</p>
+          </div>
+          <div class="highlight-card glass">
+            <i class="fa-solid fa-code"></i>
+            <h3>Core Skills</h3>
+            <p>HTML, CSS, JavaScript, PHP &amp; MySQL &mdash; the stack I use to build my projects</p>
+          </div>
+          <div class="highlight-card glass">
+            <i class="fa-solid fa-rocket"></i>
+            <h3>Currently Learning</h3>
+            <p>MERN Stack &mdash; MongoDB, Express.js, React.js &amp; Node.js</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <p class="section-eyebrow">Skills</p>
+      <h2 class="section-title">What I work with</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-category glass">
+          <h3><i class="fa-solid fa-display"></i> Frontend Development</h3>
+
+          <div class="skill-item">
+            <div class="skill-label">
+              <span>HTML5</span>
+              <span class="skill-tag tag-proficient">Proficient</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:92%"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-label">
+              <span>CSS3</span>
+              <span class="skill-tag tag-proficient">Proficient</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:92%"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-label">
+              <span>JavaScript</span>
+              <span class="skill-tag tag-proficient">Proficient</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category glass">
+          <h3><i class="fa-solid fa-server"></i> Backend &amp; Database</h3>
+
+          <div class="skill-item">
+            <div class="skill-label">
+              <span>PHP</span>
+              <span class="skill-tag tag-proficient">Proficient</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-label">
+              <span>MySQL</span>
+              <span class="skill-tag tag-proficient">Proficient</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category glass">
+          <h3><i class="fa-solid fa-toolbox"></i> Tools &amp; Technologies</h3>
+
+          <div class="skill-item">
+            <div class="skill-label">
+              <span>Firebase</span>
+              <span class="skill-tag tag-familiar">Familiar With</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:45%"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-label">
+              <span>Git &amp; GitHub</span>
+              <span class="skill-tag tag-familiar">Familiar With</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:40%"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category glass skill-category-wide">
+          <h3><i class="fa-solid fa-seedling"></i> Currently Learning</h3>
+          <p class="skill-sub">Building toward the MERN stack, one project at a time:</p>
+          <div class="learning-tags">
+            <span class="learning-tag">MongoDB</span>
+            <span class="learning-tag">Express.js</span>
+            <span class="learning-tag">React.js</span>
+            <span class="learning-tag">Node.js</span>
+            <span class="learning-tag">MERN Stack</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section class="section" id="education">
+    <div class="container">
+      <p class="section-eyebrow">Education</p>
+      <h2 class="section-title">My academic timeline</h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass">
+            <span class="timeline-date">2024</span>
+            <h3>Matriculation</h3>
+            <p class="timeline-org">The Educator School</p>
+            <p>Completed matriculation, building the foundation that led me toward Software Engineering.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass">
+            <span class="timeline-date">2024 &ndash; 2027 (Expected)</span>
+            <h3>Diploma in Software Engineering</h3>
+            <p class="timeline-org">Aptech Pakistan</p>
+            <p>Studying core software engineering concepts, programming fundamentals and modern development practices.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass">
+            <span class="timeline-date">2024 &ndash; 2027 (Expected)</span>
+            <h3>Diploma in Software Engineering</h3>
+            <p class="timeline-org">Aligarh Institute</p>
+            <p>Pursuing an additional diploma program to strengthen my software development skill set.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <p class="section-eyebrow">Projects</p>
+      <h2 class="section-title">Things I've built</h2>
+      <p class="section-intro">
+        A few projects from my learning journey so far. More projects &mdash; especially full
+        stack MERN apps &mdash; are on the way as I continue building.
+      </p>
+
+      <div class="projects-grid">
+
+        <!-- PROJECT 1 -->
+        <article class="project-card glass">
+          <div class="project-thumb">
+            <i class="fa-solid fa-calculator"></i>
+          </div>
+          <div class="project-body">
+            <h3>Simple Calculator</h3>
+            <p class="project-desc">
+              Replace this with your project description &mdash; explain what it does and what
+              problem it solves.
+            </p>
+            <div class="project-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Shayan0509/Calculator" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+              <a href="https://shayan0509.github.io/Calculator/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                <i class="fa-solid fa-up-right-from-square"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 2
+        <article class="project-card glass">
+          <div class="project-thumb">
+            <i class="fa-solid fa-display"></i>
+          </div>
+          <div class="project-body">
+            <h3>Project Two</h3>
+            <p class="project-desc">
+              Replace this with your project description &mdash; explain what it does and what
+              problem it solves.
+            </p>
+            <div class="project-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div> -->
+            <!-- <div class="project-links">
+              <a href="#" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+              <a href="#" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                <i class="fa-solid fa-up-right-from-square"></i> Live Demo
+              </a>
+            </div> -->
+             <!-- <div class="project-links">
+              <span class="status-badge">Coming Soon</span>
+            </div>
+          </div>
+        </article> -->
+
+        <!-- PROJECT 3 -->
+        <article class="project-card glass">
+          <div class="project-thumb">
+            <i class="fa-solid fa-database"></i>
+          </div>
+          <div class="project-body">
+            <h3>PHP Project</h3>
+            <p class="project-desc">
+              Replace this with your project description &mdash; explain what it does and what
+              problem it solves.
+            </p>
+            <div class="project-tech">
+              <span>PHP</span>
+              <span>MySQL</span>
+            </div>
+            <!-- <div class="project-links">
+              <a href="#" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+              <a href="#" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                <i class="fa-solid fa-up-right-from-square"></i> Live Demo
+              </a>
+            </div> -->
+             <div class="project-links">
+              <span class="status-badge">Coming Soon</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 4 - COMING SOON -->
+        <article class="project-card glass project-card-soon">
+          <div class="project-thumb">
+            <i class="fa-solid fa-layer-group"></i>
+          </div>
+          <div class="project-body">
+            <h3>MERN Stack Project</h3>
+            <p class="project-desc">
+              Currently learning the MERN stack and preparing future full-stack projects.
+            </p>
+            <div class="project-tech">
+              <span>MongoDB</span>
+              <span>Express</span>
+              <span>React</span>
+              <span>Node</span>
+            </div>
+            <div class="project-links">
+              <span class="status-badge">Coming Soon</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LEARNING JOURNEY ================= -->
+  <section class="section" id="learning">
+    <div class="container">
+      <p class="section-eyebrow">Roadmap</p>
+      <h2 class="section-title">My learning journey</h2>
+
+      <div class="learning-grid">
+        <div class="learning-card glass">
+          <h3><i class="fa-solid fa-spinner"></i> Current Focus</h3>
+          <ul class="check-list">
+            <li><i class="fa-solid fa-circle-notch"></i> MongoDB</li>
+            <li><i class="fa-solid fa-circle-notch"></i> Express.js</li>
+            <li><i class="fa-solid fa-circle-notch"></i> React.js</li>
+            <li><i class="fa-solid fa-circle-notch"></i> Node.js</li>
+          </ul>
+        </div>
+
+        <div class="learning-card glass">
+          <h3><i class="fa-solid fa-flag-checkered"></i> Goals</h3>
+          <ul class="check-list">
+            <li><i class="fa-solid fa-circle-check"></i> Master MERN Stack Development</li>
+            <li><i class="fa-solid fa-circle-check"></i> Build Real-World Full Stack Applications</li>
+            <li><i class="fa-solid fa-circle-check"></i> Improve Problem Solving Skills</li>
+            <li><i class="fa-solid fa-circle-check"></i> Learn Modern Software Architecture</li>
+            <li><i class="fa-solid fa-circle-check"></i> Gain Industry Experience</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <p class="section-eyebrow">Contact</p>
+      <h2 class="section-title">Let's work together</h2>
+      <p class="section-intro">
+        I'm open to internship opportunities, collaborations, and feedback on my projects.
+        Feel free to reach out!
+      </p>
+
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <a href="mailto:shayannabi09@gmail.com" class="contact-item glass">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">shayannabi09@gmail.com</span>
+            </div>
+          </a>
+
+          <a href="tel:++92 3291168794" class="contact-item glass">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <span class="contact-label">Phone</span>
+              <span class="contact-value">+923291168794</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/Shayan0509" target="_blank" rel="noopener" class="contact-item glass">
+            <i class="fa-brands fa-github"></i>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">https://github.com/Shayan0509</span>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/muhammad-shayan-nabi-475896352/" target="_blank" rel="noopener" class="contact-item glass">
+            <i class="fa-brands fa-linkedin-in"></i>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">https://www.linkedin.com/in/muhammad-shayan-nabi-475896352/</span>
+            </div>
+          </a>
+
+          <a href="https://wa.me/+923291168794" target="_blank" rel="noopener" class="contact-item glass">
+            <i class="fa-brands fa-whatsapp"></i>
+            <div>
+              <span class="contact-label">WhatsApp</span>
+              <span class="contact-value">+923291168794</span>
+            </div>
+          </a>
+        </div>
+
+        <form class="contact-form glass" id="contactForm">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="from_name" placeholder="Your name" required>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="reply_to" placeholder="you@example.com" required>
+          </div>
+          <div class="form-row">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit">
+            <span class="btn-text">Send Message</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>Shayan<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p>Built with passion and continuous learning.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-socials">
+        <h4>Connect</h4>
+        <div class="hero-socials">
+          <a href="https://github.com/Shayan0509" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/muhammad-shayan-nabi-475896352/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <!-- <a href="mailto:shayannabi09@gmail.com" aria-label="Email" class="social-icon">
+            <i class="fa-solid fa-envelope"></i>
+          </a> -->
+          <a href="https://wa.me/+923291168794" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-icon">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Shayan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button id="scrollTopBtn" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
